@@ -1,7 +1,6 @@
 
 import java.util.*;
 public class Card {
-	public Deck deck;
    //pre-conditions: Put Suit values in the enum class.
 	//post-conditions: Suit values are put in the enum class.
    public enum Suit{
@@ -22,11 +21,6 @@ public int getRank() {
 }
 public Suit getSuit() {
 	return suit;
-}
-public ArrayList<Integer> GetRanks(){
-	ArrayList<Integer> CardRanks = deck.HumanCardRanks();
-	return CardRanks;
-	
 }
 //pre-conditions: Convert instances of int ranks to String instances, and then combine the string with the enum values.
 //post-conditions: The ranks have been converted to Strings and put with enum values. 
